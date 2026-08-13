@@ -1,0 +1,40 @@
+{
+    "name": "omarseyam/laravel-chatbot",
+    "description": "Conversation-persisted AI chat scaffolding for Laravel, built on the Laravel AI SDK.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "ai", "chatbot", "laravel-ai", "agents"],
+    "authors": [
+        {
+            "name": "Omar Seyam",
+            "email": "oseyam02@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/omarseyam/laravel-chatbot",
+    "support": {
+        "issues": "https://github.com/omarseyam/laravel-chatbot/issues",
+        "source": "https://github.com/omarseyam/laravel-chatbot"
+    },
+    "require": {
+        "php": "^8.3",
+        "illuminate/contracts": "^13.0",
+        "illuminate/support": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/console": "^13.0",
+        "laravel/ai": "^0.7|^0.8|^0.9|^0.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Chatbot\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Chatbot\\ChatbotServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
